@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Ytdlp:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Ytdlp_jar</output-path>
+    <root id="archive" name="Ytdlp.jar">
+      <element id="module-output" name="Ytdlp" />
+    </root>
+  </artifact>
+</component>
